@@ -22,6 +22,11 @@ My research focuses on **Machine Learning, Explainable Artificial Intelligence (
 
 My current work explores **three-way clustering, uncertainty-aware learning, and interpretable deep models**, particularly in domains such as **agriculture and healthcare**.
 
+#### University of Regina Profiles
+
+- [Official Computer Science directory profile](https://www.uregina.ca/science/computer-science/directory/images/abid-dmmehedi.html)
+- [University-hosted academic portfolio](https://www2.cs.uregina.ca/~dha921/)
+
 ---
 
 #### Academic & Professional Background
