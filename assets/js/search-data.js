@@ -454,7 +454,14 @@ ninja.data = [{
         title: 'LinkedIn',
         section: 'Socials',
         handler: () => {
-          window.open("https://www.linkedin.com/in/mhabid# your LinkedIn user name", "_blank");
+          window.open("https://www.linkedin.com/in/mhabid", "_blank");
+        },
+      },{
+        id: 'social-scholar',
+        title: 'Google Scholar',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://scholar.google.com/citations?user=SeRSZYcAAAAJ", "_blank");
         },
       },{
       id: 'light-theme',
