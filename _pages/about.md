@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD Student · Machine Learning & AI · University of Regina
+subtitle: PhD Student · Graduate Teaching Fellow · University of Regina
 
 profile:
   align: right
@@ -16,15 +16,16 @@ profile:
 social: true
 ---
 
-I am **Dm. Mehedi Hasan Abid**, a PhD student in the [Department of Computer Science](https://www.uregina.ca/science/cs/) at the **[University of Regina, Canada](https://www.uregina.ca)**, working under the supervision of [Dr. JingTao Yao](https://www2.cs.uregina.ca/~jtyao/).
+I am **Dm. Mehedi Hasan Abid**, a PhD student and **Graduate Teaching Fellow** in the [Department of Computer Science](https://www.uregina.ca/science/computer-science/) at the **[University of Regina, Canada](https://www.uregina.ca)**, working under the supervision of [Dr. JingTao Yao](https://www2.cs.uregina.ca/~jtyao/).
 
-My research focuses on **Machine Learning, Explainable Artificial Intelligence (XAI) and Three-way clustering**, with an emphasis on building **interpretable, reliable, and efficient AI systems** for real-world applications.
+My research focuses on **Trustworthy Artificial Intelligence, Explainable AI (XAI), Computer Vision, Deep Learning, and Three-way Clustering**, with an emphasis on building **interpretable, reliable, and efficient AI systems** for real-world applications.
 
 My current work explores **three-way clustering, uncertainty-aware learning, and interpretable deep models**, particularly in domains such as **agriculture and healthcare**.
 
-#### University of Regina Profiles
+#### Academic Profiles
 
 - [Official Computer Science directory profile](https://www.uregina.ca/science/computer-science/directory/images/abid-dmmehedi.html)
+- [Google Scholar](https://scholar.google.com/citations?user=SeRSZYcAAAAJ&hl=en)
 - [University-hosted academic portfolio](https://www2.cs.uregina.ca/~dha921/)
 
 ---
@@ -41,11 +42,13 @@ My work bridges **research, teaching, and real-world deployment of intelligent s
 
 ####  Research Interests
 
-- Machine Learning  
-- Explainable AI (XAI)  
-- Three-Way Clustering  
-- Deep Learning & Interpretability  
-- Uncertainty-Aware AI Systems  
+- Machine Learning
+- Trustworthy Artificial Intelligence
+- Explainable AI (XAI)
+- Computer Vision
+- Three-Way Clustering
+- Deep Learning & Interpretability
+- Uncertainty-Aware AI Systems
 
 ---
 
@@ -58,8 +61,8 @@ I am open to **research collaborations** in my areas of interest. If you are wor
 ## 🔗 Links
 
 - 📄 [Google Scholar](https://scholar.google.com/citations?user=SeRSZYcAAAAJ&hl=en)
-- 💼 [LinkedIn](https://www.linkedin.com/in/mhabid/)  
-- 🏫 [DIU Faculty Profile](https://daffodilvarsity.edu.bd/admin-detail/abid-663f56f16600)  
+- 💼 [LinkedIn](https://www.linkedin.com/in/mhabid/)
+- 🏫 [DIU Faculty Profile](https://daffodilvarsity.edu.bd/admin-detail/abid-663f56f16600)
 
 ---
 -->
