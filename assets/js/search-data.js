@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-teaching",
           title: "teaching",
-          description: "",
+          description: "Turning &quot;wait, how does this work?&quot; into &quot;oh, that actually makes sense!&quot; — one class at a time.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/abid/teaching/";
