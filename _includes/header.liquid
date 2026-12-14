@@ -117,6 +117,12 @@
               {% endif %}
             {% endif %}
           {% endfor %}
+          <!-- Private research laboratory: access is enforced by Vercel. -->
+          <li class="nav-item">
+            <a class="nav-link" href="https://research-radar-dm-mehedi-abids-projects.vercel.app" title="Private research laboratory — sign-in required" rel="noopener noreferrer">
+              <span aria-hidden="true" class="ti ti-lock"></span> Research Lab
+            </a>
+          </li>
           {% if site.search_enabled %}
             <!-- Search -->
             <li class="nav-item">
